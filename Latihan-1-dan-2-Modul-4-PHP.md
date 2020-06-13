@@ -17,5 +17,7 @@ http://localhost/test/(nama file yang akan dijalankan).
     
     Adapun untuk mengerjakan soal diatas sebagai berikut:
     * Pertama kita membuat file html dengan nama biodata.html. Kemudian untuk menampilkan form seperti pada soal, masukkan kode seperti dibawah ini:
+      
+      ![tekwebphp2](https://user-images.githubusercontent.com/62318181/84561310-8c9b7a80-ad75-11ea-8c30-6b96ad541f8e.JPG)
 
 
