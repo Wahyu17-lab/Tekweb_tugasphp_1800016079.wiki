@@ -24,4 +24,4 @@ http://localhost/test/(nama file yang akan dijalankan).
 
       ![tekwebphp3](https://user-images.githubusercontent.com/62318181/84561646-717e3a00-ad78-11ea-8867-890b459b3d13.JPG)
 
-      Pada Program diatas terdapat code $nama=$_POST['NAMA'];. Code ini berfungsi untuk menampung teks yang di input dari file biodata.html. Kemudian teks tersebut akan masuk ke file biodata.php yang akan menjadi output. Contoh code pemanggilannya adalah** <?php echo $nim; ?>**.
+      Pada Program diatas terdapat code $nama=$_POST['NAMA'];. Code ini berfungsi untuk menampung teks yang di input dari file biodata.html. Kemudian teks tersebut akan masuk ke file biodata.php yang akan menjadi output. Contoh code pemanggilannya adalah( <?php echo $nim; ?> ).
