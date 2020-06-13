@@ -12,4 +12,5 @@ program diletakkan di folder tersebut, kemudian jalankan web browser. Tuliskan a
 http://localhost/test/(nama file yang akan dijalankan).
 
 3. Soal Latihan :
+   (https://user-images.githubusercontent.com/62318181/84561202-a4beca00-ad74-11ea-8ca4-a6762494f8ef.JPG)
 
