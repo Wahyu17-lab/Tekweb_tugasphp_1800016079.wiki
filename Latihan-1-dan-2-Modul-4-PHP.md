@@ -24,7 +24,7 @@ http://localhost/test/(nama file yang akan dijalankan).
 
       ![tekwebphp3](https://user-images.githubusercontent.com/62318181/84561646-717e3a00-ad78-11ea-8867-890b459b3d13.JPG)
 
-      Pada Program diatas terdapat code $nama=$_POST['NAMA'];. Code ini berfungsi untuk menampung teks yang di input dari file biodata.html. Kemudian teks tersebut akan masuk ke file biodata.php yang akan menjadi output. Contoh code pemanggilannya adalah seperti dibawah ini :
+      Pada Program diatas terdapat code pemanggilan. Code ini berfungsi untuk menampung teks yang di input dari file biodata.html. Kemudian teks tersebut akan masuk ke file biodata.php yang akan menjadi output. Contoh code pemanggilannya adalah seperti yang saya tandai dibawah ini :
 
       ![tekwebphp4JPG](https://user-images.githubusercontent.com/62318181/84561823-d9815000-ad79-11ea-912e-6724880e22aa.JPG)
 
@@ -56,6 +56,12 @@ http://localhost/test/(nama file yang akan dijalankan).
     * Kemudian membuat file php dengan nama mhs.php untuk membuat output seperti pada soal, untuk itu masukkan kode seperti dibawah ini : 
       
       ![tekwebphp11](https://user-images.githubusercontent.com/62318181/84562627-0f293780-ad80-11ea-8bf0-4bd0dae8bd90.JPG)
+
+      Pada Program diatas terdapat code pemanggilan. Code ini berfungsi untuk menampung teks yang di input dari file formmhs.html. Kemudian teks tersebut akan masuk ke file mhs.php yang akan menjadi output. Contoh code pemanggilannya adalah seperti yang saya tandai dibawah ini :
+       
+      ![tekwebphp12](https://user-images.githubusercontent.com/62318181/84562713-dc337380-ad80-11ea-91bd-fc34161e8d7b.JPG)
+
+
 
     
 
