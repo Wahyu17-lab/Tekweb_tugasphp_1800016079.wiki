@@ -59,7 +59,9 @@
       
        ![tekwebphp11](https://user-images.githubusercontent.com/62318181/84562627-0f293780-ad80-11ea-8bf0-4bd0dae8bd90.JPG)
 
-       Pada Program diatas terdapat code pemanggilan. Code ini berfungsi untuk menampung teks yang di input dari file formmhs.html. Kemudian teks tersebut akan masuk ke file mhs.php yang akan menjadi output. Contoh code pemanggilannya adalah seperti yang saya tandai dibawah ini :
+       Pada Program diatas terdapat code pemanggilan. Code ini berfungsi untuk menampung teks yang di input dari file formmhs.html. Kemudian teks tersebut akan masuk ke file mhs.php yang akan menjadi output. 
+
+Contoh code pemanggilannya adalah seperti yang saya tandai dibawah ini :
        
  ![tekwebphp4JPG](https://user-images.githubusercontent.com/62318181/84563178-d68b5d00-ad83-11ea-9a27-67f3a23242c1.JPG)
 
