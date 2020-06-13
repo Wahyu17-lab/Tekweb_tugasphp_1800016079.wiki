@@ -13,7 +13,7 @@ http://localhost/test/(nama file yang akan dijalankan).
 
 3. Soal Latihan :
 
-   1. ![tekwebphp1](https://user-images.githubusercontent.com/62318181/84561202-a4beca00-ad74-11ea-8ca4-a6762494f8ef.JPG)
+  ![tekwebphp1](https://user-images.githubusercontent.com/62318181/84561202-a4beca00-ad74-11ea-8ca4-a6762494f8ef.JPG)
 
 
 
