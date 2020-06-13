@@ -80,6 +80,9 @@
       
       ![tekwebphp15](https://user-images.githubusercontent.com/62318181/84562998-8bbd1580-ad82-11ea-8e0b-06df3a18ffc1.JPG)
 
+   Setelah selesai push ke repository 
+    
+    ![push](https://user-images.githubusercontent.com/62318181/84563967-a1820900-ad89-11ea-8bc0-b0edc21bfc6c.JPG)
 
 
     
