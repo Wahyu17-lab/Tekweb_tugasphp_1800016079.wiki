@@ -28,15 +28,15 @@
         ![tekwebphp4JPG](https://user-images.githubusercontent.com/62318181/84561823-d9815000-ad79-11ea-912e-6724880e22aa.JPG)
 
        Maka hasilnya sebagai berikut : 
-       1. Tampilan Form
+       a. Tampilan Form
 
          ![tekwebphp5](https://user-images.githubusercontent.com/62318181/84562015-421cfc80-ad7b-11ea-9562-1e1df2742c8d.JPG)
 
-       2. Input
+       b. Input
 
          ![tekwebphp6](https://user-images.githubusercontent.com/62318181/84562049-7abcd600-ad7b-11ea-9155-7ca6ad2bb374.JPG)
 
-       3. Output 
+       c. Output 
 
          ![tekwebphp7](https://user-images.githubusercontent.com/62318181/84562244-27e41e00-ad7d-11ea-857a-6fd24f4c62b1.JPG)
 
