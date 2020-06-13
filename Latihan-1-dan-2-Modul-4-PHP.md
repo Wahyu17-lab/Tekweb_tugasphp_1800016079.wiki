@@ -1,14 +1,15 @@
 1. Menulis program dalam PHP 
 
-   Menulis script PHP dapat menggunakan editor teks umum, seperti Notepad , Notepad++, dll atau editor khusus seperti phpEdit, Dreamweaver, dll. Setelah selesai simpan kedalam file berekstensi .php.
+   Menulis script PHP dapat menggunakan editor teks umum, seperti Notepad , Notepad++, dll atau editor khusus seperti 
+   phpEdit, Dreamweaver, dll. Setelah selesai simpan kedalam file berekstensi .php.
 
 2. Menjalankan program PHP 
 
-  Program PHP dijalankan di Webserver. Praktikum di lab menggunakan webserver XAMPP. 
-  Program PHP diletakkan di c:\xampp\htdocs yang merupakan lokasi default untuk meletakkan 
-  halaman web dan aplikasi web di XAMPP. Pada praktikum kali ini saya membuat folder baru dengan nama “test”. Setelah 
-  program diletakkan di folder tersebut, kemudian jalankan web browser. Tuliskan alamat 
-  http://localhost/test/(nama file yang akan dijalankan).
+   Program PHP dijalankan di Webserver. Praktikum di lab menggunakan webserver XAMPP. 
+   Program PHP diletakkan di c:\xampp\htdocs yang merupakan lokasi default untuk meletakkan 
+   halaman web dan aplikasi web di XAMPP. Pada praktikum kali ini saya membuat folder baru dengan nama “test”. Setelah 
+   program diletakkan di folder tersebut, kemudian jalankan web browser. Tuliskan alamat 
+   http://localhost/test/(nama file yang akan dijalankan).
 
   - Soal Latihan 1 :
 
