@@ -62,6 +62,20 @@
        
        ![tekwebphp12](https://user-images.githubusercontent.com/62318181/84562713-dc337380-ad80-11ea-91bd-fc34161e8d7b.JPG)
 
+   Maka Hasilnya sebagai berikut :
+
+   *  Tampilan Form
+
+      ![tekwebphp13](https://user-images.githubusercontent.com/62318181/84562993-8790f800-ad82-11ea-8e73-0fc65a1820d8.JPG)
+
+   *  Input
+
+      ![tekwebphp14](https://user-images.githubusercontent.com/62318181/84562995-89f35200-ad82-11ea-89f0-4fca7cc51f4b.JPG)
+
+   *  Output
+      
+      ![tekwebphp15](https://user-images.githubusercontent.com/62318181/84562998-8bbd1580-ad82-11ea-8e0b-06df3a18ffc1.JPG)
+
 
 
     
