@@ -11,7 +11,7 @@ halaman web dan aplikasi web di XAMPP. Pada praktikum kali ini saya membuat fold
 program diletakkan di folder tersebut, kemudian jalankan web browser. Tuliskan alamat 
 http://localhost/test/(nama file yang akan dijalankan).
 
--Soal Latihan 1 :
+- Soal Latihan 1 :
 
     ![a](https://user-images.githubusercontent.com/62318181/84561597-e69d3f80-ad77-11ea-9ae6-436323265429.JPG)
     
@@ -41,7 +41,7 @@ http://localhost/test/(nama file yang akan dijalankan).
 
          ![tekwebphp7](https://user-images.githubusercontent.com/62318181/84562244-27e41e00-ad7d-11ea-857a-6fd24f4c62b1.JPG)
 
- -Soal Latihan 2 :      
+ - Soal Latihan 2 :      
 
     ![tekwebphp8](https://user-images.githubusercontent.com/62318181/84562318-d12b1400-ad7d-11ea-8dba-fc85601cb488.JPG)
 
