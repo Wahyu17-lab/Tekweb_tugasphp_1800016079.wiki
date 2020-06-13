@@ -27,7 +27,7 @@
 
         Pada Program diatas terdapat code pemanggilan. Code ini berfungsi untuk menampung teks yang di input dari file biodata.html. Kemudian teks tersebut akan masuk ke file biodata.php yang akan menjadi output. Contoh code pemanggilannya adalah seperti yang saya tandai dibawah ini :
 
-   ![tekwebphp4JPG](https://user-images.githubusercontent.com/62318181/84563178-d68b5d00-ad83-11ea-9a27-67f3a23242c1.JPG)
+       ![tekwebphp4JPG](https://user-images.githubusercontent.com/62318181/84563178-d68b5d00-ad83-11ea-9a27-67f3a23242c1.JPG)
 
 
        Maka hasilnya sebagai berikut : 
