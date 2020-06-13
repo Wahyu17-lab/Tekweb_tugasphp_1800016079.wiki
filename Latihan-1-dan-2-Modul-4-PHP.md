@@ -40,3 +40,11 @@ http://localhost/test/(nama file yang akan dijalankan).
       3. Output 
 
          ![tekwebphp7](https://user-images.githubusercontent.com/62318181/84562244-27e41e00-ad7d-11ea-857a-6fd24f4c62b1.JPG)
+
+      
+
+    ![tekwebphp8](https://user-images.githubusercontent.com/62318181/84562318-d12b1400-ad7d-11ea-8dba-fc85601cb488.JPG)
+
+    ![tekwebphp9](https://user-images.githubusercontent.com/62318181/84562320-d25c4100-ad7d-11ea-9b34-2a803464391c.JPG)
+
+    
