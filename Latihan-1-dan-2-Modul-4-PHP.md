@@ -3,7 +3,7 @@
 Menulis script PHP dapat menggunakan editor teks umum, seperti Notepad , Notepad++, dll atau 
 editor khusus seperti phpEdit, Dreamweaver, dll. Setelah selesai simpan kedalam file berekstensi .php.
 
-2.Menjalankan program PHP 
+2. Menjalankan program PHP 
 
 Program PHP dijalankan di Webserver. Praktikum di lab menggunakan webserver XAMPP. 
 Program PHP diletakkan di c:\xampp\htdocs yang merupakan lokasi default untuk meletakkan 
