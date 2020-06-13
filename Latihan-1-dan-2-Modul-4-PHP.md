@@ -82,7 +82,7 @@
 
    Setelah selesai push ke repository 
     
-    ![push](https://user-images.githubusercontent.com/62318181/84563967-a1820900-ad89-11ea-8bc0-b0edc21bfc6c.JPG)
+   ![push](https://user-images.githubusercontent.com/62318181/84563967-a1820900-ad89-11ea-8bc0-b0edc21bfc6c.JPG)
 
 
     
