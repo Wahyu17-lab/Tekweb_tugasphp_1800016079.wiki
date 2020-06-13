@@ -47,6 +47,16 @@ http://localhost/test/(nama file yang akan dijalankan).
 
     ![tekwebphp9](https://user-images.githubusercontent.com/62318181/84562320-d25c4100-ad7d-11ea-9b34-2a803464391c.JPG)
 
+    Adapun untuk mengerjakan soal diatas sebagai berikut:
+    
+    * Pertama kita membuat file html dengan nama formmhs.html. Kemudian masukkan script/kode yang tertera pada soal seperti dibawah ini:
 
+      ![tekwebphp10](https://user-images.githubusercontent.com/62318181/84562564-83171000-ad7f-11ea-97a6-30236e19bb63.JPG)
+
+    * Kemudian membuat file php dengan nama mhs.php untuk membuat output seperti pada soal, untuk itu masukkan kode seperti dibawah ini : 
+      
+      ![tekwebphp11](https://user-images.githubusercontent.com/62318181/84562627-0f293780-ad80-11ea-8bf0-4bd0dae8bd90.JPG)
+
+    
 
     
