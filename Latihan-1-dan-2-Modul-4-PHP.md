@@ -1,7 +1,6 @@
 1. Menulis program dalam PHP 
 
-   Menulis script PHP dapat menggunakan editor teks umum, seperti Notepad , Notepad++, dll atau 
-   editor khusus seperti phpEdit, Dreamweaver, dll. Setelah selesai simpan kedalam file berekstensi .php.
+   Menulis script PHP dapat menggunakan editor teks umum, seperti Notepad , Notepad++, dll atau editor khusus seperti phpEdit, Dreamweaver, dll. Setelah selesai simpan kedalam file berekstensi .php.
 
 2. Menjalankan program PHP 
 
