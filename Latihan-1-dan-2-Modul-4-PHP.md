@@ -15,19 +15,21 @@
     ![a](https://user-images.githubusercontent.com/62318181/84561597-e69d3f80-ad77-11ea-9ae6-436323265429.JPG)
     
       Adapun untuk mengerjakan soal diatas sebagai berikut:
+
       * Pertama kita membuat file html dengan nama biodata.html. Kemudian untuk menampilkan form seperti pada soal, masukkan kode seperti dibawah ini:
       
       ![tekwebphp1](https://user-images.githubusercontent.com/62318181/84561530-64148000-ad77-11ea-990e-4a787dab2fed.JPG)
 
       * Kedua membuat file php dengan nama biodata.php, kemudian masukkan kode seperti dibawah ini:
 
-        ![tekwebphp3](https://user-images.githubusercontent.com/62318181/84561646-717e3a00-ad78-11ea-8867-890b459b3d13.JPG)
+       ![tekwebphp3](https://user-images.githubusercontent.com/62318181/84561646-717e3a00-ad78-11ea-8867-890b459b3d13.JPG)
 
         Pada Program diatas terdapat code pemanggilan. Code ini berfungsi untuk menampung teks yang di input dari file biodata.html. Kemudian teks tersebut akan masuk ke file biodata.php yang akan menjadi output. Contoh code pemanggilannya adalah seperti yang saya tandai dibawah ini :
 
         ![tekwebphp4JPG](https://user-images.githubusercontent.com/62318181/84561823-d9815000-ad79-11ea-912e-6724880e22aa.JPG)
 
        Maka hasilnya sebagai berikut : 
+
        a. Tampilan Form
 
          ![tekwebphp5](https://user-images.githubusercontent.com/62318181/84562015-421cfc80-ad7b-11ea-9562-1e1df2742c8d.JPG)
